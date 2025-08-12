@@ -73,6 +73,7 @@ export function renderOrderSummary(){
             </div>
         
         `;
+        
 
 
     });

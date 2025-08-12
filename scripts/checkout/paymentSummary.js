@@ -54,7 +54,9 @@ export function renderPaymentSummary(){
             <button class="place-order-button button-primary">
                 Place your order
             </button>
-    `;    
+    `;  
+    document.querySelector('.js-return-to-home-link')
+    .innerHTML=`${cartQuantity} Items`  
     document.querySelector('.js-payment-summary')
     .innerHTML=paymentSummaryHTML;
 }
