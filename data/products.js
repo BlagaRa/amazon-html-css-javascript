@@ -97,13 +97,17 @@ export function loadProductsFetch(){
 
       }
       return new Product(productDetails);
-    });
+    })
     console.log('load products')
     
-  });
+  }).catch((error)=>{
+      console.log('unexpected error')
+      console.log(error)
+    });;
   return promise;
 
 }
+loadProductsFetch()
 
 /*
 loadProductsFetch().then(()=>{
@@ -124,6 +128,10 @@ export function loadProducts(fun){
   });
   console.log('load products')
   fun();
+    });
+    xhr.addEventListener('error',(error)=>{
+      console.log('unexpected error. Please try again later');
+      console.log(error)
     })
 
 
